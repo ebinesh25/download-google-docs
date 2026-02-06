@@ -1,0 +1,12 @@
+[project]
+name = "downdocs"
+version = "0.1.0"
+description = "CLI tool to download Google Docs from stdin"
+dependencies = [
+  "google-api-python-client",
+  "google-auth",
+  "google-auth-oauthlib"
+]
+
+[project.scripts]
+downdocs = "downdocs.cli:main"

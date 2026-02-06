@@ -1,0 +1,2 @@
+[console_scripts]
+downdocs = downdocs.cli:main

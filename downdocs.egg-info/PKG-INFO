@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: downdocs
+Version: 0.1.0
+Summary: CLI tool to download Google Docs from stdin
+Requires-Dist: google-api-python-client
+Requires-Dist: google-auth
+Requires-Dist: google-auth-oauthlib

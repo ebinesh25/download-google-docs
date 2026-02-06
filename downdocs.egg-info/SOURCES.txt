@@ -1,0 +1,9 @@
+pyproject.toml
+downdocs/__init__.py
+downdocs/cli.py
+downdocs.egg-info/PKG-INFO
+downdocs.egg-info/SOURCES.txt
+downdocs.egg-info/dependency_links.txt
+downdocs.egg-info/entry_points.txt
+downdocs.egg-info/requires.txt
+downdocs.egg-info/top_level.txt
