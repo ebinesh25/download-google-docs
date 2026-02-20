@@ -86,7 +86,7 @@ def main():
 
     parser.add_argument(
         "--format",
-        choices=["docx", "txt"],
+        choices=["docx", "txt", "md"],
         default="docx",
         help="Download format (default: docx)"
     )
@@ -123,6 +123,7 @@ def main():
             ".docx",
         ),
         "txt": ("text/plain", ".txt"),
+        "md": ("text/markdown", ".md"),
     }
 
     mime_type, ext = mime_map[args.format]
